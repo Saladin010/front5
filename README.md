@@ -23,4 +23,3 @@ npm run build
 - **Cloudflare Pages**:
   - Build command: `npm run build`
   - Build output directory: `dist`
-  - SPA fallback included at `public/_redirects`
