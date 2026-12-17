@@ -1,0 +1,118 @@
+@layer components {
+  /* Fluid Display Statement — MORAE Sound scroll reveal (80px desktop) */
+  .type-display-statement {
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: clamp(36px, 5.56vw, 80px);
+    line-height: clamp(40px, 3.89vw, 56px);
+    letter-spacing: -0.05em;
+  }
+
+  /* H1 — Hero Serif Display (56px / 50.4px / -2.8px) */
+  .type-h1 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    font-size: clamp(40px, 3.89vw, 56px);
+    line-height: 0.9;
+    letter-spacing: -0.05em;
+  }
+
+  /* H2 — Section Satoshi Display (48px / 48px / -2.88px) */
+  .type-h2 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: clamp(32px, 3.33vw, 48px);
+    line-height: 1;
+    letter-spacing: -0.06em;
+  }
+
+  /* H3 — Feature & Product Card Serif Title (44px / 48.4px / -1.76px) */
+  .type-h3 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    font-size: clamp(32px, 3.06vw, 44px);
+    line-height: 1.1;
+    letter-spacing: -0.04em;
+  }
+
+  /* H4 — Highlights Satoshi Heading (36px / 36px / -2.16px) */
+  .type-h4 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: clamp(28px, 2.5vw, 36px);
+    line-height: 1;
+    letter-spacing: -0.06em;
+  }
+
+  /* H5 — Eyebrow / Card Author / Compact Product Heading (20px / 24px / -0.4px) */
+  .type-h5 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: -0.02em;
+  }
+
+  /* Highlight Card Title (19px / 22.8px / -1.14px) */
+  .type-card-title {
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: 19px;
+    line-height: 22.8px;
+    letter-spacing: -0.06em;
+  }
+
+  /* Brand Wordmark & Nav Utility (18px / 21.6px / -1.44px) */
+  .type-brand {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 21.6px;
+    letter-spacing: -0.08em;
+  }
+
+  /* Product Price (20px / normal) */
+  .type-price {
+    font-family: var(--font-mono);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 1.2;
+    letter-spacing: 0;
+  }
+
+  /* Body Large — Testimonial Quotes & Feature Index [1]..[5] (18px / 25.2px / -0.36px) */
+  .type-body-lg {
+    font-family: var(--font-mono);
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 25.2px;
+    letter-spacing: -0.02em;
+  }
+
+  /* Body Base — Descriptions, CTAs & Controls (16px / 19.2px / -0.32px) */
+  .type-body {
+    font-family: var(--font-mono);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19.2px;
+    letter-spacing: -0.02em;
+  }
+
+  /* Body Small — Variant Pills, Footer Links & Captions (14px / 16.8px / -0.28px) */
+  .type-body-sm {
+    font-family: var(--font-mono);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 16.8px;
+    letter-spacing: -0.02em;
+  }
+
+  /* Micro Mono — Technical Sub-captions (12px / 12px / 0) */
+  .type-micro {
+    font-family: var(--font-micro);
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 12px;
+    letter-spacing: 0;
+  }
+}

@@ -1,0 +1,118 @@
+:root {
+  /* ==========================================================================
+     Typography Font Families (_reference/tokens.json)
+     ========================================================================== */
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-display: "Satoshi", "Inter", sans-serif;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "Roboto Mono", monospace;
+  --font-micro: "Fragment Mono", monospace;
+  --font-doto: "Doto", sans-serif;
+
+  /* ==========================================================================
+     Color Palette (_reference/tokens.json)
+     ========================================================================== */
+  /* Backgrounds */
+  --color-bg-canvas: #000000;
+  --color-bg-glass: rgba(15, 15, 15, 0.7);
+  --color-bg-surface-1: #1f1f1f;
+  --color-bg-surface-2: #252525;
+  --color-bg-surface-3: #262626;
+  --color-bg-white: #ffffff;
+
+  /* Text */
+  --color-text-primary: #ffffff;
+  --color-text-offwhite: #f0f0f0;
+  --color-text-light: #d9d9d9;
+  --color-text-secondary: #bfbfbf;
+  --color-text-link: rgba(255, 255, 255, 0.7);
+  --color-text-muted: #8f8f8f;
+  --color-text-price: #8a8a8a;
+  --color-text-subtle: #878787;
+  --color-text-dim: rgba(255, 255, 255, 0.1);
+  --color-text-inverted: #0a0a0a;
+  --color-text-inverted-hover: #111111;
+
+  /* Accent & Icons */
+  --color-accent: #fc721b;
+  --color-icon-muted: #6b6b6b;
+
+  /* Borders */
+  --color-border-subtle: rgba(231, 231, 227, 0.1);
+  --color-border-hairline: rgba(232, 232, 227, 0.1);
+
+  /* Gradients */
+  --gradient-fade-x: linear-gradient(90deg, rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 100%);
+
+  /* ==========================================================================
+     Layout, Container & Spacing (_reference/tokens.json)
+     ========================================================================== */
+  --container-max-width: 1440px;
+  --gutter-desktop: 56px;
+  --gutter-mobile: 20px;
+  --nav-height-desktop: 80px;
+  --nav-height-mobile: 76px;
+
+  /* Section Vertical Padding Tokens */
+  --section-space-sm: 100px;
+  --section-space-md: 120px;
+  --section-space-lg: 130px;
+  --section-space-xl: 140px;
+  --section-space-2xl: 160px;
+  --section-space-3xl: 180px;
+
+  /* Exact Layout Gap Scale */
+  --gap-2: 2px;
+  --gap-4: 4px;
+  --gap-8: 8px;
+  --gap-10: 10px;
+  --gap-12: 12px;
+  --gap-14: 14px;
+  --gap-16: 16px;
+  --gap-20: 20px;
+  --gap-24: 24px;
+  --gap-28: 28px;
+  --gap-32: 32px;
+  --gap-36: 36px;
+  --gap-58: 58px;
+  --gap-60: 60px;
+  --gap-70: 70px;
+  --gap-100: 100px;
+  --gap-104: 104px;
+  --gap-120: 120px;
+
+  /* ==========================================================================
+     Radii, Shadows & Backdrop Blurs (_reference/tokens.json)
+     ========================================================================== */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-xl: 32px;
+
+  --shadow-ambient-deep:
+    rgba(0, 0, 0, 0.19) 0.839802px 1.51164px 3.11267px -0.3125px,
+    rgba(0, 0, 0, 0.19) 1.99048px 3.58286px 7.37757px -0.625px,
+    rgba(0, 0, 0, 0.19) 3.63084px 6.53551px 13.4574px -0.9375px,
+    rgba(0, 0, 0, 0.19) 6.03627px 10.8653px 22.373px -1.25px,
+    rgba(0, 0, 0, 0.19) 9.74808px 17.5465px 36.1305px -1.5625px,
+    rgba(0, 0, 0, 0.19) 15.9566px 28.7219px 59.1421px -1.875px,
+    rgba(0, 0, 0, 0.19) 27.4762px 49.4572px 101.839px -2.1875px,
+    rgba(0, 0, 0, 0.19) 50px 90px 185.321px -2.5px;
+
+  --blur-glass-sm: 35px;
+  --blur-glass-md: 36px;
+  --blur-glass-lg: 47px;
+
+  /* ==========================================================================
+     Motion & Z-Index Scale (_reference/motion.json)
+     ========================================================================== */
+  --ease-framer: cubic-bezier(0.44, 0, 0.56, 1);
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-link: 0.4s;
+
+  --z-sticky-content: 1;
+  --z-hero-video: 3;
+  --z-hero-text: 6;
+  --z-floating-bar: 8;
+  --z-navbar: 10;
+  --z-cursor: 13;
+}
